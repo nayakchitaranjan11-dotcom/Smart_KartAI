@@ -1,0 +1,11 @@
+# Portable launcher & local runtime artifacts
+.venv/
+installer_wheels/
+launcher_log.txt
+*.log
+db.sqlite3
+db.sqlite3-journal
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
